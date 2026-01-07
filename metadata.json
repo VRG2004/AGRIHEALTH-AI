@@ -1,0 +1,8 @@
+{
+  "name": "AgriHealth AI",
+  "description": "AI-powered crop and livestock health diagnosis and smart recommendation system for farmers.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
